@@ -1,0 +1,18 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IntelliJ / Eclipse / VS Code
+.idea/
+*.iml
+.project
+.settings/
+.classpath
+.vscode/
+
+# OS files
+.DS_Store
